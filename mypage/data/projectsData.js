@@ -9,7 +9,7 @@ export const projects = [
             "CSS",
             "JavaScript"
         ],
-        "link": "https://fangwenky.github.io/2.5.4/index.html",
+        "link": "https://fangwenky.github.io/tyzm/",
         "category": "Web应用",
         "date": "2025-09-28",
         "contentType": "markdown",
