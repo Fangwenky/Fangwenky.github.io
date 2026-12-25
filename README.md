@@ -2,13 +2,13 @@
 
 > 一个 AI 本科生的个人作品集与学习笔记：双语（中文 / 英文）静态站 + 本地 Markdown 内容管理后台 + GitHub Pages / VPS 自动化发布。
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-222?logo=githubpages&logoColor=white)](https://fangwenky.github.io/mypage/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-222?logo=githubpages&logoColor=white)](https://fangwenky.github.io/)
 [![Node](https://img.shields.io/badge/Node-%E2%89%A522.12-339933?logo=node.js&logoColor=white)](tools/mypage-admin/package.json)
 [![Markdown](https://img.shields.io/badge/Content-Markdown-000?logo=markdown&logoColor=white)](mypage/content/articles)
 [![License](https://img.shields.io/badge/Use-Personal%20Portfolio-blue)](#)
 
 仓库地址：[`Fangwenky/Fangwenky.github.io`](https://github.com/Fangwenky/Fangwenky.github.io)
-线上站点：[fangwenky.github.io/mypage](https://fangwenky.github.io/mypage/)
+线上站点：[fangwenky.github.io](https://fangwenky.github.io/)
 备用站点：<https://fangwenky.dpdns.org>
 
 ---
@@ -41,13 +41,14 @@
 
 ```text
 .
-├── mypage/                       # 静态个人主页（GitHub Pages 实际托管的目录）
+├── mypage/                       # 静态个人主页（通过 GitHub Actions 发布到根路径）
 │   ├── index.html                # 首页（作品集）
 │   ├── articles.html             # 文章列表
 │   ├── article-detail.html       # 文章详情
 │   ├── projects.html             # 项目列表
 │   ├── project-detail.html       # 项目详情
 │   ├── archive.html              # 归档
+│   ├── friends.html              # 友链
 │   ├── about.html                # 关于我
 │   ├── search.html               # 搜索
 │   ├── style.css / script.js     # 全站样式与脚本
@@ -56,13 +57,12 @@
 │   │   └── projects/<project-id>/# 项目源文件
 │   ├── data/                     # 由后台生成的静态数据（articlesData.js 等）
 │   └── images/                   # 全站图片资源
+├── .github/workflows/            # GitHub Pages 自动部署工作流（仅发布 mypage/ 到 /）
 ├── tools/mypage-admin/           # 本地 Node.js 内容管理后台
 │   ├── src/                      # Express 服务、解析器、Git / 部署服务
 │   ├── scripts/                  # generate / migrate / audit 等命令行脚本
 │   ├── public/                   # 后台前端静态资源
 │   └── test/                     # node:test 测试
-├── ai-doodle/                    # 另一个独立小项目：浏览器端 AI 涂鸦 demo
-├── dqcf/                         # 另一个独立项目：词汇记忆 Web App
 ├── start-mypage-admin.command    # macOS 一键启动后台的脚本
 └── README.md
 ```
@@ -255,7 +255,7 @@ updatedAt: '2026-05-25T00:00:00.000Z'
 MYPAGE_DEPLOY_HOST=root@107.175.115.136
 MYPAGE_DEPLOY_ROOT=/var/www/fangwenky-home
 MYPAGE_DEPLOY_URL=https://fangwenky.dpdns.org
-MYPAGE_GITHUB_PAGES_URL=https://fangwenky.github.io/mypage
+MYPAGE_GITHUB_PAGES_URL=https://fangwenky.github.io
 MYPAGE_DEPLOY_KEEP_RELEASES=5
 ```
 
@@ -291,6 +291,6 @@ MYPAGE_DEPLOY_KEEP_RELEASES=5
 
 - 站点的样式与交互大量使用 [Font Awesome](https://fontawesome.com)、[IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono)、[Nunito](https://fonts.google.com/specimen/Nunito) 等开源字体与图标。
 - 文章内容均为本人学习笔记，欢迎通过 Issue / PR 指出错误或补充。
-- 仓库中 `ai-doodle/`、`dqcf/` 是作者另两个独立的小项目，仅作归档展示，与本主页的发布流程相互独立。
+- 原仓库中的独立项目已拆分至独立仓库并继续通过 GitHub Pages 托管：[ai-doodle](https://github.com/Fangwenky/ai-doodle)（`https://fangwenky.github.io/ai-doodle/`）、[dqcf](https://github.com/Fangwenky/dqcf)（`https://fangwenky.github.io/dqcf/`）。
 
 如果你喜欢这个项目，欢迎 ⭐️ Star 支持一下。

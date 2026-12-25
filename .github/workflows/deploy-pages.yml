@@ -1,0 +1,84 @@
+name: Deploy Personal Homepage to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "mypage/**"
+      - ".github/workflows/deploy-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Stage static site and legacy /mypage redirects
+        shell: bash
+        run: |
+          set -euo pipefail
+          rm -rf _site
+          mkdir -p _site/mypage/images
+          cp -R mypage/. _site/
+          touch _site/.nojekyll
+
+          # Keep legacy avatar URL working for existing friend links
+          if [ -f mypage/images/avatar.jpg ]; then
+            cp mypage/images/avatar.jpg _site/mypage/images/avatar.jpg
+          fi
+
+          # Generate legacy /mypage/* redirects preserving query string and hash
+          for html in mypage/*.html; do
+            page="$(basename "$html")"
+            if [ "$page" = "index.html" ]; then
+              target_path="/"
+              canonical_url="https://fangwenky.github.io/"
+            else
+              target_path="/${page}"
+              canonical_url="https://fangwenky.github.io/${page}"
+            fi
+            cat > "_site/mypage/${page}" <<EOF
+          <!DOCTYPE html>
+          <html lang="zh-CN">
+          <head>
+            <meta charset="UTF-8">
+            <meta name="robots" content="noindex">
+            <title>Redirecting…</title>
+            <link rel="canonical" href="${canonical_url}">
+            <meta http-equiv="refresh" content="0; url=${target_path}">
+            <script>
+              window.location.replace(${target_path@Q} + window.location.search + window.location.hash);
+            </script>
+          </head>
+          <body>
+            <p>页面已迁移至 <a href="${target_path}">${canonical_url}</a></p>
+          </body>
+          </html>
+          EOF
+          done
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -15,9 +15,9 @@ export const friends = [
 
 export const siteLinkInfo = {
     name: 'FangWenkyのblog',
-    url: 'https://fangwenky.github.io/mypage/',
+    url: 'https://fangwenky.github.io/',
     altUrl: 'https://fangwenky.dpdns.org/',
-    avatar: 'https://fangwenky.github.io/mypage/images/avatar.jpg',
+    avatar: 'https://fangwenky.github.io/images/avatar.jpg',
     description: '晚七探索世界的传送锚点——记录思考、项目、作品的个人站',
     descriptionEn: "Wenky's waypoint for exploring the world — a personal site for thoughts, projects, and creations.",
     email: 'fangmierui@gmail.com'

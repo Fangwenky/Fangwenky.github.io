@@ -95,7 +95,7 @@ VPS 参数可通过环境变量覆盖：
 MYPAGE_DEPLOY_HOST=root@107.175.115.136
 MYPAGE_DEPLOY_ROOT=/var/www/fangwenky-home
 MYPAGE_DEPLOY_URL=https://fangwenky.dpdns.org
-MYPAGE_GITHUB_PAGES_URL=https://fangwenky.github.io/mypage
+MYPAGE_GITHUB_PAGES_URL=https://fangwenky.github.io
 MYPAGE_DEPLOY_KEEP_RELEASES=5
 ```
 

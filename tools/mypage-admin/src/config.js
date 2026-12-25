@@ -24,7 +24,7 @@ export const deployConfig = {
     sshHost: process.env.MYPAGE_DEPLOY_HOST || 'root@107.175.115.136',
     deployRoot: process.env.MYPAGE_DEPLOY_ROOT || '/var/www/fangwenky-home',
     vpsUrl: process.env.MYPAGE_DEPLOY_URL || 'https://fangwenky.dpdns.org',
-    githubPagesUrl: process.env.MYPAGE_GITHUB_PAGES_URL || 'https://fangwenky.github.io/mypage',
+    githubPagesUrl: process.env.MYPAGE_GITHUB_PAGES_URL || 'https://fangwenky.github.io',
     keepReleases: Number.isFinite(configuredReleaseRetention)
         ? Math.max(2, Math.floor(configuredReleaseRetention))
         : 5
