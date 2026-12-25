@@ -94,7 +94,7 @@ VPS 参数可通过环境变量覆盖：
 ```bash
 MYPAGE_DEPLOY_HOST=vps
 MYPAGE_DEPLOY_ROOT=/var/www/fangwenky-home
-MYPAGE_DEPLOY_URL=https://fangwenky.dpdns.org
+MYPAGE_DEPLOY_URL=https://wenky.cc
 MYPAGE_GITHUB_PAGES_URL=https://fangwenky.github.io
 MYPAGE_DEPLOY_KEEP_RELEASES=5
 ```

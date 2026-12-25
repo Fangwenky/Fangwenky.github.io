@@ -23,7 +23,7 @@ export const sessionFile = process.env.MYPAGE_ADMIN_SESSION_FILE
 export const deployConfig = {
     sshHost: process.env.MYPAGE_DEPLOY_HOST || 'vps',
     deployRoot: process.env.MYPAGE_DEPLOY_ROOT || '/var/www/fangwenky-home',
-    vpsUrl: process.env.MYPAGE_DEPLOY_URL || 'https://fangwenky.dpdns.org',
+    vpsUrl: process.env.MYPAGE_DEPLOY_URL || 'https://wenky.cc',
     githubPagesUrl: process.env.MYPAGE_GITHUB_PAGES_URL || 'https://fangwenky.github.io',
     keepReleases: Number.isFinite(configuredReleaseRetention)
         ? Math.max(2, Math.floor(configuredReleaseRetention))

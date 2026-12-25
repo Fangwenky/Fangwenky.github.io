@@ -9,7 +9,7 @@
 
 仓库地址：[`Fangwenky/Fangwenky.github.io`](https://github.com/Fangwenky/Fangwenky.github.io)
 线上站点：[fangwenky.github.io](https://fangwenky.github.io/)
-备用站点：<https://fangwenky.dpdns.org>
+备用站点：<https://wenky.cc> / <https://fangwenky.dpdns.org>
 
 ---
 
@@ -254,7 +254,7 @@ updatedAt: '2026-05-25T00:00:00.000Z'
 ```bash
 MYPAGE_DEPLOY_HOST=vps
 MYPAGE_DEPLOY_ROOT=/var/www/fangwenky-home
-MYPAGE_DEPLOY_URL=https://fangwenky.dpdns.org
+MYPAGE_DEPLOY_URL=https://wenky.cc
 MYPAGE_GITHUB_PAGES_URL=https://fangwenky.github.io
 MYPAGE_DEPLOY_KEEP_RELEASES=5
 ```
