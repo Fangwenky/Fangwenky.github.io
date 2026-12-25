@@ -21,7 +21,7 @@ export const sessionFile = process.env.MYPAGE_ADMIN_SESSION_FILE
     || path.join(os.tmpdir(), `mypage-admin-session-${process.getuid?.() ?? 'user'}.json`);
 
 export const deployConfig = {
-    sshHost: process.env.MYPAGE_DEPLOY_HOST || 'root@107.175.115.136',
+    sshHost: process.env.MYPAGE_DEPLOY_HOST || 'vps',
     deployRoot: process.env.MYPAGE_DEPLOY_ROOT || '/var/www/fangwenky-home',
     vpsUrl: process.env.MYPAGE_DEPLOY_URL || 'https://fangwenky.dpdns.org',
     githubPagesUrl: process.env.MYPAGE_GITHUB_PAGES_URL || 'https://fangwenky.github.io',

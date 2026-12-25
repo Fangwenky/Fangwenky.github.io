@@ -252,7 +252,7 @@ updatedAt: '2026-05-25T00:00:00.000Z'
 ### VPS 参数（环境变量覆盖）
 
 ```bash
-MYPAGE_DEPLOY_HOST=root@107.175.115.136
+MYPAGE_DEPLOY_HOST=vps
 MYPAGE_DEPLOY_ROOT=/var/www/fangwenky-home
 MYPAGE_DEPLOY_URL=https://fangwenky.dpdns.org
 MYPAGE_GITHUB_PAGES_URL=https://fangwenky.github.io

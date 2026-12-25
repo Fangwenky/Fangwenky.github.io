@@ -92,7 +92,7 @@ VPS 部署始终从刚刚推送的 Git 提交创建只读快照，不直接上�
 VPS 参数可通过环境变量覆盖：
 
 ```bash
-MYPAGE_DEPLOY_HOST=root@107.175.115.136
+MYPAGE_DEPLOY_HOST=vps
 MYPAGE_DEPLOY_ROOT=/var/www/fangwenky-home
 MYPAGE_DEPLOY_URL=https://fangwenky.dpdns.org
 MYPAGE_GITHUB_PAGES_URL=https://fangwenky.github.io
