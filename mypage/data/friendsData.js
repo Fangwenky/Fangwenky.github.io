@@ -10,13 +10,25 @@ export const friends = [
         tags: ['个人实验室', 'AIGC', 'Python', '嵌入式'],
         tagsEn: ['Personal Lab', 'AIGC', 'Python', 'Embedded'],
         featured: true
+    },
+    {
+        id: 'sak1m-site',
+        name: '/Sak1m!/',
+        author: 'Sak1m!',
+        url: 'https://sakuyainazaki.github.io/',
+        avatar: 'https://sakuyainazaki.github.io/favicon.png',
+        description: '僕ら また出逢えるように——人大人工智能本科生 Sak1m! 的个人站，专注 AI Infra、Coding Agents 与日常思考记录。',
+        descriptionEn: "Sak1m!'s personal site (AI @ RUC) — exploring AI Infra, Coding Agents, projects, and life notes.",
+        tags: ['AI Infra', 'Coding Agents', '个人博客', 'Vibe Coding'],
+        tagsEn: ['AI Infra', 'Coding Agents', 'Blog', 'Vibe Coding'],
+        featured: true
     }
 ];
 
 export const siteLinkInfo = {
     name: 'FangWenkyのblog',
     url: 'https://fangwenky.github.io/',
-    altUrl: 'https://fangwenky.dpdns.org/',
+    altUrl: 'https://wenky.cc/',
     avatar: 'https://fangwenky.github.io/images/avatar.jpg',
     description: '晚七探索世界的传送锚点——记录思考、项目、作品的个人站',
     descriptionEn: "Wenky's waypoint for exploring the world — a personal site for thoughts, projects, and creations.",

@@ -3,7 +3,7 @@ import { projects } from './data/projectsData.js?v=20261203-1';
 import { skills } from './data/skillsData.js?v=20260925-1';
 import { aboutMe } from './data/aboutMeData.js?v=20261126-1';
 import { createTimeline } from './data/archiveData.js?v=20260925-1';
-import { friends, siteLinkInfo } from './data/friendsData.js?v=20261118-3';
+import { friends, siteLinkInfo } from './data/friendsData.js?v=20261225-1';
 import { uiText, articleTranslations, projectTranslations, aboutTranslations } from './data/i18nData.js?v=20261126-1';
 
 const prefersReducedMotion = window.matchMedia
