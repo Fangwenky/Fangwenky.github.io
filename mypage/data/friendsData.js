@@ -22,6 +22,18 @@ export const friends = [
         tags: ['AI Infra', 'Coding Agents', '个人博客', 'Vibe Coding'],
         tagsEn: ['AI Infra', 'Coding Agents', 'Blog', 'Vibe Coding'],
         featured: true
+    },
+    {
+        id: 'jacky-blog',
+        name: "Jacky's Blog",
+        author: 'Jacky Hu',
+        url: 'https://www.jackyhu.top/',
+        avatar: 'https://www.jackyhu.top/avatar.jpg',
+        description: 'Still falling.',
+        descriptionEn: 'Still falling.',
+        tags: ['机器人学习', '世界模型', '个人博客'],
+        tagsEn: ['Robot Learning', 'World Models', 'Blog'],
+        featured: true
     }
 ];
 
